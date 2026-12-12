@@ -392,3 +392,6 @@
 | SRC-243 | Афиша / концерты / Стари град | официальный билетный оператор | Tickets.rs — Gipsy Kings и Peter Bence | https://tickets.rs/tour/gipsy_kings_ft_tonino_baliardo_3062 ; https://tickets.rs/tour/peter_bence_3066 ; https://tickets.rs/venue/mts_dvorana_21 | Даты, время, площадка и билеты | 2026-12-10 | Gipsy Kings ft. Tonino Baliardo: 11 апреля 2027 20:00 от 3800 RSD; Peter Bence: 27 мая 2027 20:00 от 4500 RSD; mts Dvorana, Dečanska 14. |
 
 | SRC-244 | Прогулки / исторический центр / Стари град | официальный туристический источник | TOB — Knez Mihailova | https://www.tob.rs/en/what-to-see/belgrade-attractions/knez-mihailova | Улица, маршрут, исторические здания и учреждения культуры | 2026-12-11 | Пешеходная улица соединяет район Теразие и Калемегдан, вдоль расположены галереи, музеи и кафе; доступность учреждений зависит от их режима. |
+
+
+| SRC-245 | Развлечения / мастер-классы / Чукарица | официальный источник мастерской | Maison Adorable — керамические мастер-классы | https://maisonadorable.rs/radionice/ | Формат, адрес, цены и запись | 2026-12-12 | Trebevićka 49, ручная лепка 2 часа 4400 RSD, материалы и обжиг включены; запись с предоплатой 50%, готовые изделия примерно через три недели. |
