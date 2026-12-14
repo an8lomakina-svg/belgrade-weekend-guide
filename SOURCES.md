@@ -398,3 +398,6 @@
 
 
 | SRC-246 | Прогулки / исторический центр / Стари град | официальный туристический источник | TOB — Skadarlija | https://www.tob.rs/en/see-and-do/attractions/skadarlija | Исторический характер улицы и культурные особенности | 2026-12-12 | Мощёная улица, исторические кафаны, богемная история и традиционная музыка в ресторанах. |
+
+
+| SRC-247 | Прогулки / парки / Савски-Венац | официальный городской источник | Город Белград — парк Manjež | https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a86251/Park-Manjez-jedan-od-najstarijih-i-najlepsih-gradskih-parkova.html | Расположение, история и памятники | 2026-12-14 | Городской парк между Nemanjina, Resavska, Kralja Milana и Svetozara Markovića; памятники Шопену и Листу, рядом Югославский драматический театр. |
