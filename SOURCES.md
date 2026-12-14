@@ -401,3 +401,6 @@
 
 
 | SRC-247 | Прогулки / парки / Савски-Венац | официальный городской источник | Город Белград — парк Manjež | https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a86251/Park-Manjez-jedan-od-najstarijih-i-najlepsih-gradskih-parkova.html | Расположение, история и памятники | 2026-12-14 | Городской парк между Nemanjina, Resavska, Kralja Milana и Svetozara Markovića; памятники Шопену и Листу, рядом Югославский драматический театр. |
+
+
+| SRC-248 | Афиша / выставки / Стари град | официальный источник музея | Музей современного искусства — контакты и режим салона | https://msub.org.rs/kontakt/ | Режим посещения Салона MSUB | 2026-12-14 | Салон Pariska 14 открыт 12:00–20:00, кроме вторника; выходной вторник. |
