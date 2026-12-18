@@ -1692,6 +1692,11 @@ allItems.push(["Cookie Beacon Brunch","food","🥞","Кафе · бранч и �
 checkedPlaces["Cookie Beacon Brunch"]={address:"Kralja Petra 20a, Stari grad, Beograd",hours:"Ежедневно 09:00–18:00 · бранч весь день",source:"https://www.cookiebeacon.com/stores/belgrade/",kind:"official"};
 verifiedCardTags["Cookie Beacon Brunch"]=["brunch","pets"];
 costs["Cookie Beacon Brunch"]=990;
+// 18 декабря 2026: Muzej slatkiša, официальный источник SRC-260.
+allItems.push(["Muzej slatkiša","museums","🍬","Музей сладостей · интерактивная коллекция · центр","Музей старых упаковок, жевательной резинки и конфет с игровыми экспонатами и мини-мастерской по изготовлению сладостей. Совет · Возьмите наличные: музей не принимает банковские карты.","Без мастерской: взрослые 600 RSD · дети 1–12 лет 400 RSD · с изготовлением сладостей взрослые 900 RSD, дети 700 RSD","Pajsijeva 1, Stari grad, Beograd","https://muzejslatkisa.rs/o-nama/"]);
+checkedPlaces["Muzej slatkiša"]={address:"Pajsijeva 1, Stari grad, Beograd",hours:"Вт–Пт 11:00–18:00 · вход каждый час · Пн закрыто; по выходным индивидуальные посещения недоступны из-за праздников",source:"https://muzejslatkisa.rs/kontakt/",kind:"official"};
+verifiedCardTags["Muzej slatkiša"]=["hidden","family"];
+costs["Muzej slatkiša"]=600;
 // Late-added events must be included in the catalog total shown in the header.
 document.getElementById('totalStat').textContent=(allItems.length-(duplicateBar44Index>=0?1:0)-allItems.filter(x=>suppressedEvents.has(x[0])).length)+' мест и событий';
 
