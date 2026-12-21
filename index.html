@@ -1708,6 +1708,10 @@ costs["Debeli Medved"]=340;
 allItems.push(["Demokratija","food","🍸","Коктейльный и винный бар · Стари град","Бар на пешеходной улице Зетска с авторскими коктейлями, домашними ликёрами, вином и закусками. Внутри запрещены обычные сигареты, но разрешены электронные устройства; спокойные питомцы приветствуются.","Коктейль Easy Peasy 800 RSD · Inzhir 900 RSD · цены по меню","Zetska 13, Stari grad, Beograd","https://demokratijabar.rs/"]);
 checkedPlaces["Demokratija"]={address:"Zetska 13, Stari grad, Beograd",hours:"Пн 18:00–00:00 · Вт–Чт и Вс 15:00–00:00 · Пт–Сб 15:00–01:00",source:"https://demokratijabar.rs/en/about/",kind:"official"};
 checkedPlaces["Royal Lounge Belgrade"]={address:"Strahinjića Bana 52, Stari grad, Beograd",hours:"Вс–Чт 16:00–00:00 · Пт–Сб 16:00–01:00",source:"https://royalloungebelgrade.com/contact/",kind:"official"};
+// 21 декабря 2026: выставка в Галерее-легате, источник SRC-264.
+addEventCard({title:"Jesper Just — «Пространство между нами»",emoji:"🎬",type:"Выставка · видеоинсталляции · 23 декабря 2026 — 16 февраля 2027",description:"Первая персональная выставка датского художника Jesper Just в Сербии: фильмы и видеоинсталляции исследуют отношения людей, тела и пространства. Дополнительная кинопрограмма проходит в основном здании музея на Ушће.",price:"Вход в Галерею-легат свободный · условия кинопрограммы уточняйте у музея",address:"Galerija-legat Milice Zorić i Rodoljuba Čolakovića, Rodoljuba Čolakovića 2, Dedinje, Beograd",url:"https://msub.org.rs/exhibition/jesper-just-prostor-izmedu-nas/",start:"2026-12-23",end:"2027-02-16",hours:"10:00–18:00 · Вт закрыто · открытие 23 декабря в 18:00",map:"https://www.google.com/maps/search/?api=1&query=Galerija+legat+Milice+Zoric+Rodoljuba+Colakovica+2+Beograd"});
+knownClosedWeekdays["Jesper Just — «Пространство между нами»"]=[2];
+costs["Jesper Just — «Пространство между нами»"]=0;
 // Late-added events must be included in the catalog total shown in the header.
 document.getElementById('totalStat').textContent=(allItems.length-(duplicateBar44Index>=0?1:0)-allItems.filter(x=>suppressedEvents.has(x[0])).length)+' мест и событий';
 
