@@ -1,3 +1,10 @@
+## 2026-12-22 11:11 Europe/Belgrade — природа и водный досуг
+
+- Добавлен Hajd park — Хайд-парк в Савски-Венце: городской парк между Bulevar vojvode Putnika, Topčiderski venac и Bulevar kneza Aleksandra Karađorđevića, прогулочные дорожки и упражнения, рядом Музей Югославии. Источник — город https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a87518/Hajd-park-pruza-jedan-od-najlepsih-pogleda-na-Beograd.html, добавлен SRC-268. Варианты Hajd/Hyde/Хайд проверены на дубль. Адрес задаёт границу парка; Maps — поисковая ссылка, прямую карточку вручную не сверяли.
+- Перепроверены Топчидерский парк по https://www.beograd.rs/lat/zivot-u-beogradu/beogradska-riznica/a85693/Topciderski-park-jedinstvena-prostorna-i-kulturna-celina-Beograda.html, Космай по https://www.tob.rs/en/mladenovac-kat, Бойчинская лесная зона по официальным материалам города. Программы mts Dvorana и Tickets.rs просмотрены частично; afisha.rs не отдала страницу веб-инструменту. Полное сопоставление афиш, остальных природных карточек, прямых Maps и фильтров не завершено.
+- Проверка синтаксиса JavaScript прошла. Опубликованный сайт https://an8lomakina-svg.github.io/belgrade-weekend-guide/ снова доступен: подтверждены публикации Bokiozo, Zemunska bajka, Jesper Just, Milan Stašević и исправление цены Muzej slatkiša. Новый Hajd park при поиске ещё не появился, поэтому его публикацию и фильтры нужно перепроверить после развёртывания. Фото не менялись.
+- Коммиты: источник 7e3dbdb86a22fcc53ba9b1d3a73627501bd6e37c, карточка ff215ded0da27682db9ff47210b543a48b598829.
+
 ## 2026-12-22 08:14 Europe/Belgrade — с детьми и pet-friendly
 
 - Добавлено семейное представление Bokiozo Grandiozo — Новогодний цирк: 27 декабря 2026 в 17:00, mts Dvorana, Sala 1, Dečanska 14, билеты от 800 RSD. Проверен дубль по названию, площадке и дате; возраст не указан, рекомендовано уточнить. Официальный источник https://mtsdvorana.rs/dogadjaj/bokiozo-grandiozo-novogodisnji-cirkus добавлен как SRC-267. Maps — поисковая ссылка, прямую карточку вручную не сопоставляли.
