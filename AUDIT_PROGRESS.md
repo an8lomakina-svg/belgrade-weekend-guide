@@ -1,3 +1,11 @@
+## 2026-12-22 05:06 Europe/Belgrade — городские мероприятия
+
+- Добавлен фестиваль Zemunska bajka — Земунская сказка, Veliki trg, Zemun, 30 ноября 2026 — 3 января 2027. Формат и период подтверждены городом https://www.beograd.rs/lat/beoinfo-vesti/a116888/Otvorena-manifestacija-Zemunska-bajka.html; часы, платный вход на каток и бесплатные уроки с инструктором — в интервью представителя муниципалитета https://www.euronews.rs/srbija/politika/254845/otvorena-zemunska-bajka-na-velikom-trgu/vest. Цена катка не объявлена. Проверены варианты имени и площади: дубля в каталоге нет. Источник SRC-266, Google Maps — поисковая ссылка без ручного сопоставления.
+- У 64. Novogodišnji vašar перепроверены часы и свободный вход, добавлена стоимость парковки 300 RSD за начатый час по объявлению города https://www.beograd.rs/lat/beoinfo-vesti/a116926/Pocinje-danas-64.-Novogodisnji-vasar-na-Beogradskom-sajmu.html. Фотографии и иллюстрации не менялись.
+- Открыты mts Dvorana и Tickets.rs; afisha.rs вернула пустое содержимое в веб-инструменте. Полная ежедневная сверка афиши и остальных городских событий, фильтров и прямых ссылок Maps не завершена.
+- Проверка синтаксиса JavaScript пройдена. Опубликованный сайт https://an8lomakina-svg.github.io/belgrade-weekend-guide/ проверить не удалось: браузер сообщил о приостановленном сетевом доступе, веб-инструмент также вернул ошибку. При восстановлении связи проверить публикацию фестиваля и выставок Jesper Just / Milan Stašević.
+- Коммиты: источник 76fb6ef469fcc5d58b079cf1f552033c6519c169, карточки 9e2322621d4f3ef337b37815d0bcd42493d3ec81.
+
 ## 2026-12-22 02:10 Europe/Belgrade — музеи
 
 - Добавлена выставка Milan Stašević — «Iza vidljivog» в Muzej Zepter, 26 ноября 2026 — 28 февраля 2027: живопись и инсталляция, Knez Mihailova 42, Вт–Пт 12:00–20:00, Сб–Вс 10:00–20:00, Пн выходной; взрослый билет 200 RSD, льготный 100 RSD, воскресенье бесплатно. Дубль по названию и имени не найден. Официальный источник https://zeptermuzej.rs/izlozba-milana-stasevica-iza-vidljivog/ и тарифы https://zeptermuzej.rs/en/information/; добавлен SRC-265. Ссылка Maps поисковая, прямая карточка не проверена.
