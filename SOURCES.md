@@ -455,3 +455,5 @@
 | SRC-272 | Бары / паназиатская кухня / Белград | официальный источник заведения | Angry Monk — ресторан и коктейльный бар | https://www.angrymonk.rs/ | меню, формат, адрес, часы и бронирование | 2026-12-22 | Uzun Mirkova 11; Вс–Чт 12:00–00:00, Пт–Сб 12:00–02:00; сайт указывает подтверждение брони по email. |
 
 | SRC-273 | Афиша / джаз / Белград | официальный источник организатора и площадки | Muzička produkcija RTS — Silver Lady | https://mp.rts.rs/en/ | концерт, дата, время и артисты; площадка https://mtsdvorana.rs/dogadjaj/silver-lady-big-bend-rts-stjepko-gut | 2026-12-22 | 23 декабря 2026 в 20:00, mts Dvorana, Sala 1; цена и наличие — по ссылке площадки. |
+
+| SRC-274 | Афиша / концерты / Новый Белград | официальный источник площадки и билетный оператор | ABBA Symphonic Tribute Show | https://savacentar.rs/dogadjaji/abba-symphonic-tribute-show/ | дата, площадка, формат и билетный переход https://tickets.rs/event/abba_symphonic_tribute_show_26082 | 2026-12-22 | 23 декабря 2026 в 20:00, Sava Centar, Plava dvorana; стоимость и наличие — у билетного оператора. |
