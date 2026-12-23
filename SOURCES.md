@@ -457,3 +457,5 @@
 | SRC-273 | Афиша / джаз / Белград | официальный источник организатора и площадки | Muzička produkcija RTS — Silver Lady | https://mp.rts.rs/en/ | концерт, дата, время и артисты; площадка https://mtsdvorana.rs/dogadjaj/silver-lady-big-bend-rts-stjepko-gut | 2026-12-22 | 23 декабря 2026 в 20:00, mts Dvorana, Sala 1; цена и наличие — по ссылке площадки. |
 
 | SRC-274 | Афиша / концерты / Новый Белград | официальный источник площадки и билетный оператор | ABBA Symphonic Tribute Show | https://savacentar.rs/dogadjaji/abba-symphonic-tribute-show/ | дата, площадка, формат и билетный переход https://tickets.rs/event/abba_symphonic_tribute_show_26082 | 2026-12-22 | 23 декабря 2026 в 20:00, Sava Centar, Plava dvorana; стоимость и наличие — у билетного оператора. |
+
+| SRC-275 | Афиша / детям / бесплатно / Белград | официальный источник площадки | Palata nauke — бесплатный день | https://www.palatanauke.rs/korisne-informacije/ | бесплатные выставки и детский уголок 24 декабря, адрес и часы | 2026-12-23 | Двухлетие площадки, четверг 24 декабря 2026; научный уголок для детей 5–7 лет https://palatanauke.rs/decji-naucni-kutak/. Другие программы могут быть платными. |
