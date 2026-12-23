@@ -1,4 +1,10 @@
 
+## 2026-12-23 08:10 Europe/Belgrade — с детьми и pet-friendly
+
+- Проверены действующая карточка Palata nauke и официальный источник https://www.palatanauke.rs/korisne-informacije/: 24 декабря 2026, 10:00–18:00, бесплатное посещение выставок и детского научного уголка ко второй годовщине; условия других программ уточняются отдельно. Дубль события по названию и дате не найден. Добавлена карточка «Palata nauke — бесплатный день», адрес Kralja Milana 11, и источник SRC-275; возраст детского уголка 5–7 лет подтверждён https://palatanauke.rs/decji-naucni-kutak/.
+- Перепроверена программа детских концертов https://www.kolarac.rs/koncerti/decji-koncert-televizijska-muzicka-carolija-26-12-2026/; цена и наличие билетов отдельных сеансов не подтверждены, карточки не добавлены. Афиша https://mtsdvorana.rs/dogadjaji подтверждает ранее внесённое событие Bokiozo.
+- Синтаксис встроенных JS-скриптов проверен. На опубликованном сайте доступны «Сегодня», «Завтра» и выбор даты; при проверке афиши на 24 декабря новое событие ещё не отображалось. Деплой и полный аудит карточек блока, включая Google Maps и pet-friendly, не подтверждены.
+
 ## 2026-12-22 23:26 Europe/Belgrade — общая ревизия и баланс
 
 - Сверены публичная афиша Sava Centar https://savacentar.rs/dogadjaji/abba-symphonic-tribute-show/ и карточка продажи https://tickets.rs/event/abba_symphonic_tribute_show_26082: ABBA Symphonic Tribute Show, 23 декабря 2026 в 20:00, Plava dvorana, Milentija Popovića 9; стоимость и наличие уточняются по билету. Проверка по названию не выявила дубля; добавлено событие через addEventCard и источник SRC-274.
