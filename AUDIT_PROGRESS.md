@@ -1,3 +1,9 @@
+## 2026-12-24 05:25 Europe/Belgrade — городские мероприятия
+
+- Добавлена карточка «Novogodišnje čarolije — Новогодние чары»: 26 декабря, 11:00–14:00, Park otvorenog srca у Kuća kralja Petra Prvog, Vase Pelagića 40. Бесплатная семейная программа; подарки только по ранее полученному ваучеру. Дублей по названию и площадке не найдено. Официальные подтверждения: https://www.savskivenac.rs/lat/vesti-i-saopstenja/novogodisnje-carolije-26-decembra-u-parku-otvorenog-srca и https://www.beograd.rs/lat/beoinfo-vesti/a117001/Manifestacija-Novogodisnje-carolije-i-podela-paketica-na-Savskom-vencu.html. Источник зарегистрирован как SRC-279 и добавлен в discoverySources.
+- Добавлено фото площадки Nikolina Šepić, CC BY-SA 4.0, источник: https://commons.wikimedia.org/wiki/File:Ku%C4%87a_kralja_Petra_I_Kara%C4%91or%C4%91evi%C4%87a_01.jpg. Синтаксис скриптов проверен; на опубликованном сайте событие отображается в повестке 26 декабря, поиск находит карточку, фотография загружается. Google Maps — поиск по адресу, не подтверждённая прямая метка.
+- Дополнительно проверялись площадка Sava Centar и праздничная программа Zimska bajka; полная проверка каждой существующей карточки блока, актуального наличия билетов и всех прямых меток карт не выполнена.
+
 
 ## 2026-12-24 02:21 Europe/Belgrade — музеи
 
