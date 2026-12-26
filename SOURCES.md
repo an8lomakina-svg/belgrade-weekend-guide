@@ -470,3 +470,5 @@
 
 
 | SRC-280 | Природа / парки / Новый Белград | официальный городской источник | Город Белград — Park ljubavi в Блоке 1 | https://www.beograd.rs/lat/beoinfo-vesti/a114774/Otvoren-Park-ljubavi-u-Bloku-1.html | Название, открытие, локация и обустройство парка | 2026-12-24 | 14.07.2026 открыт обновлённый парк в Блоке 1 с пешеходными дорожками, круглыми скамьями, скамьёй-сердцем и фонтаном Igra mladosti. Соседние дома Pariske komune 7, 9, 11; кандидат для отдельной карточки после проверки подходящего визуала. |
+
+| SRC-281 | Афиша / литература / Стари град | официальный организатор и площадка | Kolarac — Poezija uživo! Nenad Milošević | https://www.kolarac.rs/predavanja/poezija-uzivo-nenad-milosevic/ | дата, место и бесплатные билеты | 2026-12-25 | 26.12.2026 19:00, Predavački amfiteatar, Studentski trg 5; вход свободный, билеты получают в кассе. Фото здания Helen Ben, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Zgrada_Kolar%C4%8Devog_narodnog_univerziteta_by_Helena_Benko.jpg. |
